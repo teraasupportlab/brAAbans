@@ -1,0 +1,322 @@
+[
+  {
+    "word": "Houdoe",
+    "meaning": "Tot ziens",
+    "phonetic": "Houdoe",
+    "approved": true,
+    "region": "Algemeen",
+    "voice": ""
+  },
+  {
+    "word": "Goeiemorrege",
+    "meaning": "Goedemorgen",
+    "phonetic": "goeiemorregge",
+    "approved": true,
+    "region": "Algemeen",
+    "voice": ""
+  },
+  {
+    "word": "Alles goed?",
+    "meaning": "Hoe gaat het?",
+    "phonetic": "Alles goed?",
+    "approved": true,
+    "region": "Algemeen",
+    "voice": ""
+  },
+  {
+    "word": "Tot straks",
+    "meaning": "Tot later",
+    "phonetic": "Tot straks",
+    "approved": true,
+    "region": "Algemeen",
+    "voice": ""
+  },
+  {
+    "word": "Welkom, kom d’r in",
+    "meaning": "Welkom, kom binnen",
+    "phonetic": "Welkom, kom d’r in",
+    "approved": true,
+    "region": "Algemeen",
+    "voice": ""
+  },
+  {
+    "word": "Skôn",
+    "meaning": "Mooi",
+    "phonetic": "Skônn",
+    "approved": true,
+    "region": "Algemeen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Kei",
+    "meaning": "Heel erg",
+    "phonetic": "Kai",
+    "approved": true,
+    "region": "Algemeen",
+    "voice": ""
+  },
+  {
+    "word": "Menneke",
+    "meaning": "Jongen",
+    "phonetic": "Menneke",
+    "approved": true,
+    "region": "Algemeen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Un bietje",
+    "meaning": "Een beetje",
+    "phonetic": "een bietje",
+    "approved": true,
+    "region": "Algemeen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Durske",
+    "meaning": "Meisje",
+    "phonetic": "Durske",
+    "approved": true,
+    "region": "Algemeen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Gij",
+    "meaning": "Jij",
+    "phonetic": "Gai",
+    "approved": true,
+    "region": "Algemeen",
+    "voice": ""
+  },
+  {
+    "word": "Ge",
+    "meaning": "Je",
+    "phonetic": "Ge",
+    "approved": true,
+    "region": "Algemeen",
+    "voice": ""
+  },
+  {
+    "word": "Wa",
+    "meaning": "Wat",
+    "phonetic": "Waah",
+    "approved": true,
+    "region": "Algemeen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Gin",
+    "meaning": "Geen",
+    "phonetic": "Ghin",
+    "approved": true,
+    "region": "Algemeen",
+    "voice": ""
+  },
+  {
+    "word": "Aon",
+    "meaning": "Aan",
+    "phonetic": "àn",
+    "approved": true,
+    "region": "Algemeen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Worstenbroodje",
+    "meaning": "Broodje met vleesvulling",
+    "phonetic": "Worstenbroodje",
+    "approved": true,
+    "region": "Algemeen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Carnaval",
+    "meaning": "Volksfeest voor de vastentijd",
+    "phonetic": "Carnaval",
+    "approved": true,
+    "region": "Algemeen",
+    "voice": ""
+  },
+  {
+    "word": "Bakkie",
+    "meaning": "Kop koffie",
+    "phonetic": "Bakkie",
+    "approved": true,
+    "region": "Algemeen",
+    "voice": ""
+  },
+  {
+    "word": "Gezelligheid",
+    "meaning": "Samen plezier hebben",
+    "phonetic": "Gezelligheid",
+    "approved": true,
+    "region": "Algemeen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Kermis",
+    "meaning": "Feest met attracties",
+    "phonetic": "Kermis",
+    "approved": true,
+    "region": "Algemeen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Hellemond",
+    "meaning": "Helmond",
+    "phonetic": "Hellimond",
+    "approved": true,
+    "region": "Algemeen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Oeteldonk",
+    "meaning": "Carnavalsnaam van Den Bosch",
+    "phonetic": "Oeteldonk",
+    "approved": true,
+    "region": "Algemeen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Kruikenstad",
+    "meaning": "Carnavalsnaam van Tilburg",
+    "phonetic": "Kruikenstad",
+    "approved": true,
+    "region": "Algemeen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Lampegat",
+    "meaning": "Carnavalsnaam van Eindhoven",
+    "phonetic": "Lampegat",
+    "approved": true,
+    "region": "Algemeen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Kielegat",
+    "meaning": "Carnavalsnaam van Breda",
+    "phonetic": "Kielegat",
+    "approved": true,
+    "region": "Algemeen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Lustte koffie?",
+    "meaning": "Wil je koffie?",
+    "phonetic": "Lustte koffie?",
+    "approved": true,
+    "region": "Algemeen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Kom d’r bij",
+    "meaning": "Kom erbij",
+    "phonetic": "Kom d’r bai",
+    "approved": true,
+    "region": "Algemeen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Zitte goed?",
+    "meaning": "Zit je goed?",
+    "phonetic": "Zitte goed?",
+    "approved": true,
+    "region": "Algemeen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Nog un bakkie?",
+    "meaning": "Nog een kop koffie?",
+    "phonetic": "Nog een bakkie?",
+    "approved": true,
+    "region": "Algemeen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Dank oe wel",
+    "meaning": "Dank je wel",
+    "phonetic": "Dank oe wel",
+    "approved": true,
+    "region": "Algemeen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Da komt goed",
+    "meaning": "Dat komt goed",
+    "phonetic": "Da komp goe",
+    "approved": true,
+    "region": "Algemeen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Doe mar rustig aon",
+    "meaning": "Doe maar rustig aan",
+    "phonetic": "Doe mar rustig an",
+    "approved": true,
+    "region": "Algemeen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Da’s kei skôn",
+    "meaning": "Dat is heel mooi",
+    "phonetic": "Da’s kei skôn",
+    "approved": true,
+    "region": "Algemeen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Ge wit mar nooit",
+    "meaning": "Je weet maar nooit",
+    "phonetic": "guh wit mar nooit",
+    "approved": true,
+    "region": "Algemeen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Hedde da gezien?",
+    "meaning": "Heb je dat gezien?",
+    "phonetic": "Hedde da gezien?",
+    "approved": true,
+    "region": "Algemeen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Wa hedde nodig?",
+    "meaning": "Wat heb je nodig?",
+    "phonetic": "Wa hedde noddig?",
+    "approved": true,
+    "region": "Algemeen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Ik snap er gin bal van",
+    "meaning": "Ik begrijp er niets van",
+    "phonetic": "Ik snap er ghin bal van",
+    "approved": true,
+    "region": "Algemeen",
+    "voice": ""
+  },
+  {
+    "word": "Ge kunt da wel",
+    "meaning": "Je kunt dat wel",
+    "phonetic": "Ge kunt da wel",
+    "approved": true,
+    "region": "Algemeen",
+    "voice": "Microsoft Frank - Dutch (Netherlands)"
+  },
+  {
+    "word": "Da hoeft nie",
+    "meaning": "Dat hoeft niet",
+    "phonetic": "Da hoef nie",
+    "approved": true,
+    "region": "Algemeen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Houdoe en bedankt",
+    "meaning": "Tot ziens en bedankt",
+    "phonetic": "Houdoe en bedankt",
+    "approved": true,
+    "region": "Algemeen",
+    "voice": ""
+  }
+]

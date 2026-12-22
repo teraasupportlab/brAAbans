@@ -318,5 +318,1285 @@
     "approved": true,
     "region": "Algemeen",
     "voice": ""
+  },
+  {
+    "word": "Goeienavond",
+    "meaning": "Goedenavond",
+    "phonetic": "Goeienavond",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Goeiemiddag",
+    "meaning": "Goedemiddag",
+    "phonetic": "Goeiemiddag",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Hoe is 't?",
+    "meaning": "Hoe gaat het?",
+    "phonetic": "Hoe is 't?",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Hoe ist ermee?",
+    "meaning": "Hoe gaat het met je?",
+    "phonetic": "Hoe ist ermee?",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Lang nie gezien",
+    "meaning": "Lang niet gezien",
+    "phonetic": "Lang nie gezien",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Alles kits?",
+    "meaning": "Alles in orde?",
+    "phonetic": "Alles kits?",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Tot zo meteen",
+    "meaning": "Tot zo",
+    "phonetic": "Tot zo meteen",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Hou oe goed",
+    "meaning": "Het beste",
+    "phonetic": "Hou oe goed",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Slaap lekker, hè",
+    "meaning": "Welterusten",
+    "phonetic": "Slaap lekker, hè",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Kom binnen, jong",
+    "meaning": "Kom binnen",
+    "phonetic": "Kom binnen, jong",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Fijn da ge d'r bent",
+    "meaning": "Fijn dat je er bent",
+    "phonetic": "Fijn da ge d'r bent",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Wa leuk da ge komt",
+    "meaning": "Wat leuk dat je komt",
+    "phonetic": "Wa leuk da ge komt",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Gaode mee?",
+    "meaning": "Ga je mee?",
+    "phonetic": "Gaode mee?",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Ziede nog wel",
+    "meaning": "Ik zie je nog wel",
+    "phonetic": "Ziede nog wel",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Tot merge",
+    "meaning": "Tot morgen",
+    "phonetic": "Tot merge",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Tot de volgende keer",
+    "meaning": "Tot een volgende keer",
+    "phonetic": "Tot de volgende keer",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Ajuu",
+    "meaning": "Dag",
+    "phonetic": "Ajuu",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Goeiedag samen",
+    "meaning": "Goedendag allemaal",
+    "phonetic": "Goeiedag samen",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Hoe hedde 't?",
+    "meaning": "Hoe gaat het met je?",
+    "phonetic": "Hoe hedde 't?",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Doe de groeten thuis",
+    "meaning": "Groet de mensen thuis",
+    "phonetic": "Doe de groeten thuis",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Achterbaks",
+    "meaning": "Stiekem gemeen",
+    "phonetic": "Achterbaks",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Erpel",
+    "meaning": "Aardappel",
+    "phonetic": "Erpel",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Pèèrd",
+    "meaning": "Paard",
+    "phonetic": "Pèèrd",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Kènder",
+    "meaning": "Kinderen",
+    "phonetic": "Kènder",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Vur",
+    "meaning": "Voor",
+    "phonetic": "Vur",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Achterum",
+    "meaning": "Achterom",
+    "phonetic": "Achterum",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Buks",
+    "meaning": "Broek",
+    "phonetic": "Buks",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Blaag",
+    "meaning": "Kind",
+    "phonetic": "Blaag",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Smoel",
+    "meaning": "Gezicht",
+    "phonetic": "Smoel",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Knoepert",
+    "meaning": "Groot exemplaar",
+    "phonetic": "Knoepert",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Snotneus",
+    "meaning": "Brutaal kind",
+    "phonetic": "Snotneus",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Mupke",
+    "meaning": "Klein kind",
+    "phonetic": "Mupke",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Kèèl",
+    "meaning": "Kerel",
+    "phonetic": "Kèèl",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Mik",
+    "meaning": "Brood",
+    "phonetic": "Mik",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Pèkske",
+    "meaning": "Pakje",
+    "phonetic": "Pèkske",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Bèkske",
+    "meaning": "Kopje",
+    "phonetic": "Bèkske",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Schoeffel",
+    "meaning": "Schoffel",
+    "phonetic": "Schoeffel",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Pruuke",
+    "meaning": "Pruik",
+    "phonetic": "Pruuke",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Bult",
+    "meaning": "Hoop",
+    "phonetic": "Bult",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Gère",
+    "meaning": "Graag",
+    "phonetic": "Gère",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Nie",
+    "meaning": "Niet",
+    "phonetic": "Nie",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Mar",
+    "meaning": "Maar",
+    "phonetic": "Mar",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Oe",
+    "meaning": "Jou",
+    "phonetic": "Oe",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Ons mam",
+    "meaning": "Mijn moeder",
+    "phonetic": "Ons mam",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Ons pap",
+    "meaning": "Mijn vader",
+    "phonetic": "Ons pap",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Dè",
+    "meaning": "Dat",
+    "phonetic": "Dè",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "D'n",
+    "meaning": "De (mannelijk)",
+    "phonetic": "D'n",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Unne",
+    "meaning": "Een (mannelijk)",
+    "phonetic": "Unne",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Ut",
+    "meaning": "Het",
+    "phonetic": "Ut",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Mee",
+    "meaning": "Met",
+    "phonetic": "Mee",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Vandaog",
+    "meaning": "Vandaag",
+    "phonetic": "Vandaog",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Merge",
+    "meaning": "Morgen",
+    "phonetic": "Merge",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Gistere",
+    "meaning": "Gisteren",
+    "phonetic": "Gistere",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Efkes",
+    "meaning": "Even",
+    "phonetic": "Efkes",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Seffens",
+    "meaning": "Straks",
+    "phonetic": "Seffens",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Allee",
+    "meaning": "Vooruit",
+    "phonetic": "Allee",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Nouw",
+    "meaning": "Nu",
+    "phonetic": "Nouw",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Hedde",
+    "meaning": "Heb je",
+    "phonetic": "Hedde",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Bende",
+    "meaning": "Ben je",
+    "phonetic": "Bende",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Kunde",
+    "meaning": "Kun je",
+    "phonetic": "Kunde",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Boerenkool mee worst",
+    "meaning": "Boerenkool met worst",
+    "phonetic": "Boerenkool mee worst",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Balkenbrij",
+    "meaning": "Gerecht van vlees en meel",
+    "phonetic": "Balkenbrij",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Krentemik",
+    "meaning": "Krentenbrood",
+    "phonetic": "Krentemik",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Koffietafel",
+    "meaning": "Maaltijd met brood en koffie",
+    "phonetic": "Koffietafel",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Vlaai",
+    "meaning": "Gebak met vulling",
+    "phonetic": "Vlaai",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Kruikenzeiker",
+    "meaning": "Bijnaam voor Tilburger",
+    "phonetic": "Kruikenzeiker",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Keiebijter",
+    "meaning": "Carnavalsbijnaam in Helmond",
+    "phonetic": "Keiebijter",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Boerenbruiloft",
+    "meaning": "Carnavaleske bruiloft",
+    "phonetic": "Boerenbruiloft",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Optocht",
+    "meaning": "Feestelijke stoet",
+    "phonetic": "Optocht",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Dweilen",
+    "meaning": "Van café naar café gaan",
+    "phonetic": "Dweilen",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Dweilorkest",
+    "meaning": "Feestelijk blaasorkest",
+    "phonetic": "Dweilorkest",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Prins carnaval",
+    "meaning": "Leider van het carnavalsfeest",
+    "phonetic": "Prins carnaval",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Alaaf",
+    "meaning": "Carnavalsgroet",
+    "phonetic": "Alaaf",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Zot doen",
+    "meaning": "Gek doen",
+    "phonetic": "Zot doen",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Feestje bouwen",
+    "meaning": "Feestvieren",
+    "phonetic": "Feestje bouwen",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Op visite gaon",
+    "meaning": "Op bezoek gaan",
+    "phonetic": "Op visite gaon",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Buurtfeest",
+    "meaning": "Feest voor de buurt",
+    "phonetic": "Buurtfeest",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Schuttersgilde",
+    "meaning": "Traditionele vereniging",
+    "phonetic": "Schuttersgilde",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Kermis vieren",
+    "meaning": "Naar de kermis gaan",
+    "phonetic": "Kermis vieren",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Brabants bont",
+    "meaning": "Rood-wit geblokt patroon",
+    "phonetic": "Brabants bont",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Mierlo-Hout",
+    "meaning": "Wijk van Helmond",
+    "phonetic": "Mierlo-Hout",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "De Peel",
+    "meaning": "Streek in Oost-Brabant en Limburg",
+    "phonetic": "De Peel",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Land van Cuijk",
+    "meaning": "Streek in Noordoost-Brabant",
+    "phonetic": "Land van Cuijk",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Meierij",
+    "meaning": "Historische Brabantse streek",
+    "phonetic": "Meierij",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Kempen",
+    "meaning": "Streek in Brabant en België",
+    "phonetic": "Kempen",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Baronie",
+    "meaning": "Streek rond Breda",
+    "phonetic": "Baronie",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Krabbegat",
+    "meaning": "Carnavalsnaam van Bergen op Zoom",
+    "phonetic": "Krabbegat",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Tullepetaonestad",
+    "meaning": "Carnavalsnaam van Roosendaal",
+    "phonetic": "Tullepetaonestad",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Pierewaaiers",
+    "meaning": "Carnavalsbijnaam in Uden",
+    "phonetic": "Pierewaaiers",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Kuussegat",
+    "meaning": "Carnavalsnaam van Veghel",
+    "phonetic": "Kuussegat",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Papgat",
+    "meaning": "Carnavalsnaam van Sint-Oedenrode",
+    "phonetic": "Papgat",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Heesch",
+    "meaning": "Plaats in Noord-Brabant",
+    "phonetic": "Heesch",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Cuuk",
+    "meaning": "Cuijk",
+    "phonetic": "Cuuk",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Boxmeer",
+    "meaning": "Plaats in het Land van Cuijk",
+    "phonetic": "Boxmeer",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Mill",
+    "meaning": "Plaats in het Land van Cuijk",
+    "phonetic": "Mill",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Wanroij",
+    "meaning": "Plaats in het Land van Cuijk",
+    "phonetic": "Wanroij",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Grave",
+    "meaning": "Plaats aan de Maas",
+    "phonetic": "Grave",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "De Maaskant",
+    "meaning": "Streek langs de Maas",
+    "phonetic": "De Maaskant",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Den Bosch",
+    "meaning": "’s-Hertogenbosch",
+    "phonetic": "Den Bosch",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Hertog Jan",
+    "meaning": "Historische hertog van Brabant",
+    "phonetic": "Hertog Jan",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Wilde wa drinken?",
+    "meaning": "Wil je iets drinken?",
+    "phonetic": "Wilde wa drinken?",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Hedde honger?",
+    "meaning": "Heb je honger?",
+    "phonetic": "Hedde honger?",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Pak mar wa",
+    "meaning": "Neem maar iets",
+    "phonetic": "Pak mar wa",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Schuif mar aon",
+    "meaning": "Schuif maar aan",
+    "phonetic": "Schuif mar aon",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Zal ik inschenken?",
+    "meaning": "Zal ik drinken inschenken?",
+    "phonetic": "Zal ik inschenken?",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Mee melk?",
+    "meaning": "Met melk?",
+    "phonetic": "Mee melk?",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Zonder suiker, hè",
+    "meaning": "Zonder suiker",
+    "phonetic": "Zonder suiker, hè",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Ge mot wa eten",
+    "meaning": "Je moet iets eten",
+    "phonetic": "Ge mot wa eten",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Is 't lekker?",
+    "meaning": "Is het lekker?",
+    "phonetic": "Is 't lekker?",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Ik lust da nie",
+    "meaning": "Ik lust dat niet",
+    "phonetic": "Ik lust da nie",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Nog wa erbij?",
+    "meaning": "Nog iets erbij?",
+    "phonetic": "Nog wa erbij?",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Da smaakt goed",
+    "meaning": "Dat smaakt goed",
+    "phonetic": "Da smaakt goed",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Ik zit vol",
+    "meaning": "Ik heb genoeg gegeten",
+    "phonetic": "Ik zit vol",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Pak nog un stuk",
+    "meaning": "Neem nog een stuk",
+    "phonetic": "Pak nog un stuk",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Da is vur oe",
+    "meaning": "Dat is voor jou",
+    "phonetic": "Da is vur oe",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Ik zal betalen",
+    "meaning": "Ik betaal",
+    "phonetic": "Ik zal betalen",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Wa kost da?",
+    "meaning": "Wat kost dat?",
+    "phonetic": "Wa kost da?",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Laat mar zitten",
+    "meaning": "Laat maar",
+    "phonetic": "Laat mar zitten",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Smakelijk eten",
+    "meaning": "Eet smakelijk",
+    "phonetic": "Smakelijk eten",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Ge zijt bedankt",
+    "meaning": "Bedankt",
+    "phonetic": "Ge zijt bedankt",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Da's andere koek",
+    "meaning": "Dat is iets heel anders",
+    "phonetic": "Da's andere koek",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Ge moet nie zeuren",
+    "meaning": "Je moet niet klagen",
+    "phonetic": "Ge moet nie zeuren",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Da scheelt un slok op un borrel",
+    "meaning": "Dat maakt veel verschil",
+    "phonetic": "Da scheelt un slok op un borrel",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Ge valt mee oe neus in de boter",
+    "meaning": "Je hebt geluk",
+    "phonetic": "Ge valt mee oe neus in de boter",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Da loopt wel los",
+    "meaning": "Dat komt wel goed",
+    "phonetic": "Da loopt wel los",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Nie lullen mar poetsen",
+    "meaning": "Niet praten maar aanpakken",
+    "phonetic": "Nie lullen mar poetsen",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Ge kunt de pot op",
+    "meaning": "Ik ben het niet met je eens",
+    "phonetic": "Ge kunt de pot op",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Da slaat nergens op",
+    "meaning": "Dat is onzin",
+    "phonetic": "Da slaat nergens op",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Doe nie zo flauw",
+    "meaning": "Doe niet zo kinderachtig",
+    "phonetic": "Doe nie zo flauw",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Ge bent nie van suiker",
+    "meaning": "Je kunt wel tegen regen",
+    "phonetic": "Ge bent nie van suiker",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Da zit wel snor",
+    "meaning": "Dat is in orde",
+    "phonetic": "Da zit wel snor",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Ge mot 't mar treffen",
+    "meaning": "Je moet geluk hebben",
+    "phonetic": "Ge mot 't mar treffen",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Da's gin doen",
+    "meaning": "Dat is onbegonnen werk",
+    "phonetic": "Da's gin doen",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Ge hebt gelijk",
+    "meaning": "Je hebt gelijk",
+    "phonetic": "Ge hebt gelijk",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Da valt nog mee",
+    "meaning": "Dat is minder erg dan gedacht",
+    "phonetic": "Da valt nog mee",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Ik ben kapot",
+    "meaning": "Ik ben erg moe",
+    "phonetic": "Ik ben kapot",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Da's zonde",
+    "meaning": "Dat is jammer",
+    "phonetic": "Da's zonde",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Ge mot nie overdrijven",
+    "meaning": "Je moet niet overdrijven",
+    "phonetic": "Ge mot nie overdrijven",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Ik hou m'n mond",
+    "meaning": "Ik zeg niets meer",
+    "phonetic": "Ik hou m'n mond",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Da is toch wa",
+    "meaning": "Dat is toch iets",
+    "phonetic": "Da is toch wa",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Wa bende aon 't doen?",
+    "meaning": "Wat ben je aan het doen?",
+    "phonetic": "Wa bende aon 't doen?",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Wa is er kapot?",
+    "meaning": "Wat is er stuk?",
+    "phonetic": "Wa is er kapot?",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Hedde hulp nodig?",
+    "meaning": "Heb je hulp nodig?",
+    "phonetic": "Hedde hulp nodig?",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Ik zal efkes kijken",
+    "meaning": "Ik zal even kijken",
+    "phonetic": "Ik zal efkes kijken",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Doet ie 't wir?",
+    "meaning": "Werkt hij weer?",
+    "phonetic": "Doet ie 't wir?",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Hij doet 't nie",
+    "meaning": "Hij werkt niet",
+    "phonetic": "Hij doet 't nie",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Zet 'm mar uit",
+    "meaning": "Zet hem maar uit",
+    "phonetic": "Zet 'm mar uit",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Zet 'm wir aon",
+    "meaning": "Zet hem weer aan",
+    "phonetic": "Zet 'm wir aon",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Wa bedoelde?",
+    "meaning": "Wat bedoel je?",
+    "phonetic": "Wa bedoelde?",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Kunde da uitleggen?",
+    "meaning": "Kun je dat uitleggen?",
+    "phonetic": "Kunde da uitleggen?",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Ik wit 't nie",
+    "meaning": "Ik weet het niet",
+    "phonetic": "Ik wit 't nie",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Wacht efkes",
+    "meaning": "Wacht even",
+    "phonetic": "Wacht efkes",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Ik kom eraan",
+    "meaning": "Ik kom eraan",
+    "phonetic": "Ik kom eraan",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Ge moet hier zijn",
+    "meaning": "Je moet hier zijn",
+    "phonetic": "Ge moet hier zijn",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Wa hedde gedaon?",
+    "meaning": "Wat heb je gedaan?",
+    "phonetic": "Wa hedde gedaon?",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Da hedde goed gedaon",
+    "meaning": "Dat heb je goed gedaan",
+    "phonetic": "Da hedde goed gedaon",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Ik ben zo klaor",
+    "meaning": "Ik ben zo klaar",
+    "phonetic": "Ik ben zo klaor",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "We gaon beginnen",
+    "meaning": "We gaan beginnen",
+    "phonetic": "We gaon beginnen",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Tot merge op school",
+    "meaning": "Tot morgen op school",
+    "phonetic": "Tot merge op school",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
+  },
+  {
+    "word": "Lèère praote mee hAArrie",
+    "meaning": "Leren praten met hAArrie",
+    "phonetic": "Lèère praote mee hAArrie",
+    "approved": false,
+    "region": "Nog te bepalen",
+    "voice": "Google Nederlands"
   }
 ]
